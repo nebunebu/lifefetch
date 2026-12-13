@@ -1,0 +1,44 @@
+{
+  "nodes": {
+    "lifefetch-src": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1797059782,
+        "narHash": "sha256-g6ieCMSQ5bBhvyW+lOPMKykor+LNMYtvZ7c5SUqLYZw=",
+        "owner": "bhanuprassad",
+        "repo": "lifefetch",
+        "rev": "62bc38bff7aa8ad8c4bdae82af67da273ea4eeba",
+        "type": "github"
+      },
+      "original": {
+        "owner": "bhanuprassad",
+        "repo": "lifefetch",
+        "type": "github"
+      }
+    },
+    "nixpkgs": {
+      "locked": {
+        "lastModified": 1796840808,
+        "narHash": "sha256-CiN1yJeCXmymj87irCF6TEvUCqZU7dRwN0C91bQ5t/Y=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "a349d4b3ce421fa2a68b233bf13609665ebf0884",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixos-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "root": {
+      "inputs": {
+        "lifefetch-src": "lifefetch-src",
+        "nixpkgs": "nixpkgs"
+      }
+    }
+  },
+  "root": "root",
+  "version": 7
+}
